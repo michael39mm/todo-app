@@ -1,132 +1,129 @@
+.page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #007bff, #28a745);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  font-family: Arial, sans-serif;
+}
+
+/* FORM CARD */
+.form-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  width: 350px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.2);
+  margin-bottom: 30px;
+}
+
 form {
   display: flex;
   flex-direction: column;
   gap: 12px;
-  padding: 20px;
-  margin: 20px auto;
-  width: 300px;
-  background-color: #f9f9f9;
+}
+
+h2 {
+  text-align: center;
+  color: #007bff;
+}
+
+/* INPUTS */
+input, select {
+  padding: 12px;
   border-radius: 10px;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  border: 1px solid #ccc;
+  transition: 0.3s;
 }
 
-form input,
-form select {
-  padding: 10px;
-  font-size: 16px;
-  border: 2px solid #ccc;
-  border-radius: 6px;
-  transition: border-color 0.3s ease;
-}
-
-form input:focus,
-form select:focus {
+input:focus, select:focus {
   border-color: #007bff;
+  box-shadow: 0 0 8px rgba(0,123,255,0.4);
   outline: none;
 }
 
-form button[type="submit"] {
-  background-color: #28a745;
-  color: white;
-  padding: 10px;
-  font-size: 16px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: background-color 0.3s ease;
-}
-
-form button[type="submit"]:hover {
-  background-color: #218838;
-}
-
-ul {
-  list-style: none;
-  padding: 0;
-   display: flex;
-  justify-content: flex-end;
-  align-items:end;
-  margin-top: 20px;
-  margin-left: 600px;
-  width: 100%;
-  max-width: 600px;
-}
-ul {
-  
-  margin-left: 300px;
-  width: 100%;
-  max-width: 600px;
-}
-
-li {
-  background-color: #f9f9f9;
-  margin-bottom: 10px;
-  padding: 15px;
-  border-radius: 10px;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
-  display: flex;
-  width: 8000px;
-  justify-content: space-between;
-  align-items: center;
-  font-family: 'Segoe UI', sans-serif;
-}
-
-li span {
-  flex: 1;
-  margin-right: 15px;
-  word-break: break-word;
-}
-
+/* GENERAL BUTTON STYLE */
 button {
-  padding: 8px 14px;
-  margin-left: 8px;
-  border: none;
-  border-radius: 8px;
-  font-weight: bold;
-  cursor: pointer;
-  transition: background-color 0.3s;
-}
-button:nth-child(1) {
-  background-color: #1100ff;
-  color: white;
-}
-/* Update button style */
-button:nth-child(2) {
-  background-color: #ff0000;
-  color: white;
-}
-
-button:nth-child(2):hover {
-  background-color: #0056b3;
-}
-
-/* Delete button style */
-button:nth-child(3) {
-  background-color: #078b12;
-  color: white;
-}
-
-button:nth-child(3):hover {
-  background-color: #a71d2a;
-}
-/* Update button style */
-
-
-.gold-button {
-  background-color: gold;
-  color: rgb(255, 255, 255);
   padding: 10px 16px;
-  font-size: 16px;
-  margin-right: 50px;
-  margin-top: 50px;
   border: none;
-  border-radius: 8px;
-  font-weight: bold;
+  border-radius: 25px;
+  font-weight: 600;
   cursor: pointer;
-  transition: background-color 0.3s ease;
-  margin-top: 20px;
+  transition: all 0.25s ease;
+  color: white;
+}
+
+/* ADD EVENT BUTTON */
+form button {
+  background: linear-gradient(45deg, #007bff, #00c6ff);
+}
+
+form button:hover {
+  transform: translateY(-2px) scale(1.05);
+  box-shadow: 0 8px 15px rgba(0, 123, 255, 0.4);
+}
+
+/* NEXT BUTTON */
+.gold-button {
+  margin-top: 15px;
+  width: 100%;
+  background: linear-gradient(45deg, gold, orange);
 }
 
 .gold-button:hover {
-  background-color: goldenrod;
+  transform: scale(1.07);
+  box-shadow: 0 6px 12px rgba(255, 165, 0, 0.5);
+}
+
+/* EVENTS LIST */
+.event-list {
+  width: 100%;
+  max-width: 600px;
+  list-style: none;
+  padding: 0;
+}
+
+/* EVENT CARD */
+.event-list li {
+  background: white;
+  margin-bottom: 15px;
+  padding: 15px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* EVENT TEXT */
+.event-info {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+/* ACTION BUTTONS */
+.actions {
+  margin-top: 10px;
+  display: flex;
+  gap: 10px;
+}
+
+/* UPDATE */
+.actions button:nth-child(1) {
+  background: linear-gradient(45deg, #007bff, #4facfe);
+}
+
+/* DELETE */
+.actions button:nth-child(2) {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b);
+}
+
+/* COMPLETED */
+.actions button:nth-child(3) {
+  background: linear-gradient(45deg, #28a745, #85dcb0);
+}
+
+/* HOVER EFFECT */
+.actions button:hover {
+  transform: translateY(-2px) scale(1.07);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
 }

@@ -1,41 +1,76 @@
-/* Center the button container vertically and horizontally */
-.button-container {
-  height: 100vh; /* Full screen height */
+.page {
+  height: 100vh;
   display: flex;
-  justify-content: center; /* Center horizontally */
-  align-items:center;     /* Center vertically */
-  gap: 120px;               /* Space between buttons */
-}
-
-.inButton, .upButton {
-  padding: 12px 28px;
-  font-size: 16px;
+  justify-content: center;
   align-items: center;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  font-family: Arial, sans-serif;
+}
+
+.card {
+  background: white;
+  padding: 40px 50px;
+  border-radius: 16px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.8s ease;
+}
+
+.card h1 {
+  margin-bottom: 10px;
+  font-size: 28px;
+  color: #333;
+}
+
+.card p {
+  margin-bottom: 30px;
+  color: #666;
+}
+
+.auth-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+.btn {
+  padding: 12px 30px;
+  font-size: 15px;
   border: none;
-  border-radius: 8px;
+  border-radius: 30px;
   cursor: pointer;
-  transition: background-color 0.3s ease, transform 0.2s ease;
-  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-}
-
-/* Specific styles for login button */
-.inButton {
-  background-color: #007bff;
   color: white;
+  transition: all 0.3s ease;
 }
 
-.inButton:hover {
-  background-color: #0056b3;
-  transform: scale(1.05);
+/* Login */
+.login-btn {
+  background: linear-gradient(45deg, #007bff, #00c6ff);
 }
 
-/* Specific styles for register button */
-.upButton {
-  background-color: #6c757d;
-  color: white;
+.login-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(0, 123, 255, 0.4);
 }
 
-.upButton:hover {
-  background-color: #5a6268;
-  transform: scale(1.05);
+/* Register */
+.register-btn {
+  background: linear-gradient(45deg, #28a745, #85dcb0);
+}
+
+.register-btn:hover {
+  transform: translateY(-3px) scale(1.05);
+  box-shadow: 0 10px 20px rgba(40, 167, 69, 0.4);
+}
+
+/* Animation */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
